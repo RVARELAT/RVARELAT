@@ -20,7 +20,7 @@ UCLA graduate in Linguistics & Computer Science with experience in software engi
 
 * 💻 Previously worked on **engineering and automation projects at FOX Corporation**
 * 🤖 Completed the **Break Through Tech AI Fellowship**, including an industry project with **Automation Anywhere**
-* ☁️ Currently building projects involving **backend development, AI agents, APIs, and cloud technologies**
+* ☁️ Currently building projects involving **backend development, AI agents, APIs, and cloud technologies and incoming AI Agent fellow with Break Through Tech**
 * 🌱 Currently strengthening my skills in **software engineering, system design, and AI/ML**
 * 📫 How to reach me: **[varelaricardo714@gmail.com](mailto:varelaricardo714@gmail.com)**
 
